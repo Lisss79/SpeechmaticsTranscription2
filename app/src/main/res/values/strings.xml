@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">SpeechmaticsTranscription2</string>
+
+    <string name="main_screen_header">SMT2</string>
+    <string name="transcript_screen_header">Расшифровка</string>
+
+    <string name="select_token_dialog_header">Выберите токен</string>
+    <string name="select_token_dialog_empty_tokens">Токены не добавлены</string>
+    <string name="select_token_dialog_banner_text">Токен удален</string>
+    <string name="select_token_dialog_button_add_new">Добавить новый</string>
+    <string name="select_token_dialog_delete_request">Удалить токен?</string>
+    <string name="new_token_dialog_header">Введите данные токена</string>
+    <string name="new_token_dialog_field_name">Имя токена</string>
+    <string name="new_token_dialog_field_token">Токен</string>
+    <string name="new_token_dialog_banner_text">Введите имя и токен</string>
+    <string name="new_token_dialog_checkbox_select">Выбрать основным</string>
+
+    <string name="auth_error_header">Ошибка аутентификации</string>
+
+    <string name="empty" />
+
+    <string name="button_save">Сохранить</string>
+    <string name="button_confirm">Подтвердить</string>
+    <string name="button_cancel">Отмена</string>
+    <string name="button_delete">Удалить</string>
+
+    <string name="snackbar_transcript_getting_success">Расшифровка успешно получена</string>
+    <string name="snackbar_transcript_getting_error">Не удалось получить расшифровку</string>
+    <string name="snackbar_file_save_success">Файл успешно сохранен</string>
+    <string name="snackbar_file_save_partly_success">Сохранены не все данные</string>
+    <string name="snackbar_file_save_error">Не удалось сохранить файл</string>
+    <string name="snackbar_file_send_success">Файл %s успешно отправлен</string>
+    <string name="snackbar_file_preparation_error">Не удалось подготовить файл для отправки</string>
+    <string name="snackbar_auth_error">Ошибка аутентификации</string>
+    <string name="snackbar_token_added">Токен добавлен</string>
+    <string name="snackbar_token_deleted">Токен удален</string>
+    <string name="snackbar_no_internet_connection">Нет соединения с интернетом</string>
+    <string name="snackbar_server_not_response">Сервер не отвечает</string>
+    <string name="snackbar_internal_server_error">Внутренняя ошибка сервера</string>
+    <string name="snackbar_job_not_found">Работа не найдена</string>
+    <string name="snackbar_invalid_audio_format">Неверный формат файла</string>
+    <string name="snackbar_cant_create_transcription_file">Не удалось создать файл с расшифровкой</string>
+    <string name="snackbar_file_not_found">Файл не найден</string>
+    <string name="snackbar_file_succesfully_picked">Файл успешно добавлен</string>
+    <string name="snackbar_files_succesfully_picked">Файлы успешно добавлены</string>
+    <string name="snackbar_files_partly_picked">Файлы частично добавлены</string>
+    <string name="snackbar_files_not_picked">Нечего добавлять</string>
+    <string name="snackbar_other_error">Неизвестная ошибка</string>
+
+    <string name="filter_today">Сегодня</string>
+    <string name="filter_all">Все</string>
+
+    <string name="language_ru">Русский</string>
+    <string name="language_en">Английский</string>
+    <string name="model_standard">Стандартная</string>
+    <string name="model_enhanced">Улучшенная</string>
+    <string name="model_melia_1">Мелия-1</string>
+    <string name="diarization_none">Нет</string>
+    <string name="diarization_speaker">Спикер</string>
+    <string name="diarization_channel">Канал</string>
+
+    <string name="drawer_menu_main_header">Главное меню</string>
+    <string name="drawer_menu_header_auth">Аутентификация</string>
+    <string name="drawer_menu_header_setting">Настройки</string>
+    <string name="drawer_menu_item_select_token">Выбрать токен</string>
+    <string name="drawer_menu_item_add_token">Добавить токен</string>
+    <string name="drawer_menu_item_language">Язык</string>
+    <string name="drawer_menu_item_model">Модель</string>
+    <string name="drawer_menu_item_diarization">Диаризация</string>
+    <string name="drawer_menu_item_real_server">Реальный сервер</string>
+
+    <string name="dropdown_menu_unselect_all">Снять выделение</string>
+    <string name="dropdown_menu_send_selected">Отправить выбранные</string>
+    <string name="dropdown_menu_delete_selected">Удалить выбранные</string>
+    <string name="dropdown_menu_send_unsent">Отправить неотправленные</string>
+    <string name="dropdown_menu_delete_unsent">Удалить неотправленные</string>
+    <string name="dropdown_menu_download_selected">Скачать выделенное</string>
+
+    <string name="element_unknown_name">неизвестно</string>
+    <string name="element_unknown_duration">--:--:--</string>
+    <string name="element_unknown_date">неизвестно</string>
+
+</resources>
